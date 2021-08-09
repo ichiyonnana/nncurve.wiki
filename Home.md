@@ -9,7 +9,7 @@
 1. [Fit to Curve] を押下するとカーブに合わせてエッジが変形されます
 
 ## UI説明
-<img width="180" alt="nncurve" src="https://user-images.githubusercontent.com/159296/128655998-5964c60b-9c61-4a05-9bbb-b7c8e205c737.png">
+<img width="360" alt="nncurve" src="https://user-images.githubusercontent.com/159296/128655998-5964c60b-9c61-4a05-9bbb-b7c8e205c737.png">
 
 ### Make グループ
 #### [Make Curve]
